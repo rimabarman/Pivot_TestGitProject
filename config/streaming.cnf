@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.data.ISMemDataImpl">
+    <array name="StreamingConfiguration" type="record" depth="1">
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">Pivot_TestGitProject_project.pivot_testgit.streaming.connections:EmbeddedStreaming</value>
+        <value name="description">This is the default embedded streaming account</value>
+        <value name="package">Pivot_TestGitProject</value>
+        <value name="type">Embedded Streaming</value>
+        <value name="clientId">EM7e547c329cd940578373e17923eae57a</value>
+        <value name="enabled">false</value>
+        <value name="other_properties"></value>
+        <value name="dynamic_properties">embeddedkafka.base.url=https://prod979566.es.eem.apps.a-vir-r3.ems.ipaas.test.automation.ibm.com
+embeddedkafka.mcsp.token.url=https://placeholder.invalid/ems-token</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
+    </array>
+  </record>
+</IDataXMLCoder>
